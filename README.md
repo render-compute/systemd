@@ -1,2 +1,2 @@
 # systemd
- Systemd config files for running the client 
+## Repository has moved to https://github.com/dispersednetwork/systemd
